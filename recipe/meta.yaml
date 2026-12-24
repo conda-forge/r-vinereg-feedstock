@@ -3,7 +3,7 @@
 
 package:
   name: r-vinereg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cb4b2acf34aff8daaf7f1e094a2baf9b1a59b7b8c10ef036848fdc462d9d0564
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
